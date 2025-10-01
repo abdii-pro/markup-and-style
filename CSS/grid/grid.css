@@ -1,0 +1,20 @@
+body{
+    margin: 20px;
+}
+.box{
+    background-color: lightseagreen;
+    color: white;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 150%;
+}
+.container{
+    display: grid;
+    background-color: brown;
+    grid-template-columns: repeat(3, 100px); /* 3 columns of 100px each */
+    /* grid-template-rows: 2fr 1fr; */   /* 2 rows, first row takes twice the space of second row */
+    grid-auto-rows: minmax(100px, auto);  /* auto means it can grow as much as needed */
+    grid-gap: 10px;
+    justify-content: center;
+}
